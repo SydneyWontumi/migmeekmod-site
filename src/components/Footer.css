@@ -1,0 +1,124 @@
+.footer {
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+    padding: 3rem 0;
+    width: 100%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .footer-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 2rem;
+    }
+}
+
+.footer-brand {
+    grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+    .footer-brand {
+        grid-column: span 1;
+    }
+}
+
+.footer-logo {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    text-decoration: none;
+    letter-spacing: -0.025em;
+}
+
+.footer-logo-suffix {
+    color: var(--text-white);
+}
+
+.footer-tagline {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    margin-top: 0.5rem;
+}
+
+.footer-heading {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    color: var(--primary-light);
+}
+
+.footer-links-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    width: 100%;
+}
+
+.footer-link {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    text-decoration: none;
+    transition: color 0.15s ease;
+    display: block;
+    width: 100%;
+}
+
+.footer-link:hover {
+    color: var(--primary-light);
+}
+
+.footer-hour-item {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    margin-bottom: 0.25rem;
+    width: 100%;
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    width: 100%;
+}
+
+.social-link {
+    color: var(--text-light);
+    transition: color 0.15s ease;
+}
+
+.social-link:hover {
+    color: var(--primary-light);
+}
+
+.social-icon {
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+.footer-location {
+    font-size: 0.875rem;
+    color: var(--text-light);
+    width: 100%;
+}
+
+.footer-copyright {
+    border-top: 1px solid var(--border-dark);
+    padding-top: 1.5rem;
+    text-align: center;
+    font-size: 0.875rem;
+    color: var(--text-light);
+    width: 100%;
+}
+
+.footer-copyright p {
+    margin-bottom: 0.25rem;
+}

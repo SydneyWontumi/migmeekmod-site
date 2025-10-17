@@ -1,0 +1,9 @@
+.lucide-icon {
+    display: inline-block;
+    vertical-align: middle;
+    flex-shrink: 0;
+}
+
+.lucide-icon path {
+    vector-effect: non-scaling-stroke;
+}
